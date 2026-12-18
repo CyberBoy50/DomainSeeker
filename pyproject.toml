@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "domainseeker"
+version = "1.0.0"
+description = "Local domain security check: security headers, SPF/DMARC/DKIM mail auth, AI-crawler robots rules. No third-party endpoint."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+domainseeker = "domainseeker.__main__:main"
+[tool.setuptools]
+packages = ["domainseeker"]
